@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Formulario de Inscripción</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color:#e9eef5;
+}
+
+.contenedor{
+    width:600px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:5px;
+}
+
+h1{
+    text-align:center;
+    color:#2c4a7a;
+}
+
+h2{
+    color:#b22222;
+}
+
+input, select, textarea{
+    margin-top:5px;
+    margin-bottom:10px;
+}
+
+.botones{
+    text-align:center;
+    margin-top:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>Formulario de Inscripción a Jornada Comunitaria</h1>
+
+<p>Complete la siguiente información para participar en la actividad de apoyo social.</p>
+
+<h2>Datos Personales</h2>
+
+<label>Nombre completo:</label><br>
+<input type="text" name="nombre" size="40"><br>
+
+<label>Fecha de nacimiento:</label><br>
+<input type="date" name="fecha"><br>
+
+<label>Tipo de participación:</label><br>
+<select name="participacion">
+<option>Seleccione una opción</option>
+<option>Voluntario</option>
+<option>Organizador</option>
+<option>Participante</option>
+</select>
+
+<h2>Preferencias y Disponibilidad</h2>
+
+<label>Turno disponible:</label><br>
+
+<input type="radio" name="turno"> Mañana<br>
+<input type="radio" name="turno"> Tarde<br>
+<input type="radio" name="turno"> Todo el día<br><br>
+
+<label>Áreas en las que desea colaborar:</label><br>
+
+<input type="checkbox"> Logística<br>
+<input type="checkbox"> Entrega de alimentos<br>
+<input type="checkbox"> Limpieza<br>
+<input type="checkbox"> Animación infantil<br><br>
+
+<label>Color de camiseta preferido:</label><br>
+<input type="color"><br>
+
+<h2>Documentos y Comentarios</h2>
+
+<label>Adjuntar identificación o autorización:</label><br>
+<input type="file"><br><br>
+
+<label>Observaciones adicionales:</label><br>
+<textarea rows="5" cols="50"></textarea>
+
+<div class="botones">
+<br>
+<input type="submit" value="Enviar formulario">
+<input type="reset" value="Limpiar datos">
+</div>
+
+</div>
+
+</body>
+</html>
